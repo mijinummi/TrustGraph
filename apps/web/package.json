@@ -1,0 +1,16 @@
+{
+  "name": "@trustgraph/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TrustGraph Web Dashboard and Contributor Profiles",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "@trustgraph/types": "*",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "license": "MIT"
+}
